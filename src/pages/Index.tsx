@@ -63,7 +63,7 @@ const Index: React.FC = () => {
             animate={{ opacity: 1, x: 0 }}
           >
             <h1 className="text-2xl font-display font-bold text-foreground">
-              <span className="gold-text">Prime</span> Estates
+              <span className="gold-text">Veda</span> Ai
             </h1>
           </motion.div>
           
